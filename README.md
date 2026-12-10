@@ -17,7 +17,7 @@
 
 ---
 
-### 👋 Namaste! Main Yashwant hoon
+### 👋 Hi, I'm Yashwant
 
 ```python
 class Yashwant:
@@ -26,7 +26,7 @@ class Yashwant:
     works_on   = ["protein PTM site prediction", "DNA-methylation age clocks",
                   "protein language models", "reproducibility audits"]
     believes   = "A model is only as good as its benchmark."
-    currently  = "Writing papers, building benchmarks, drinking too much chai ☕"
+    currently  = "Writing papers, building benchmarks, drinking too much tea ☕"
 ```
 
 ### 🔬 Research Interests
